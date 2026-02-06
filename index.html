@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Duckling</title>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sacramento&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Background Music -->
+<audio id="bg-music" src="music.mp3" loop></audio>
+
+<div class="hearts"></div>
+
+<div id="container">
+
+    <div id="image-container"></div>
+
+    <div id="love-message"></div>
+
+    <div id="text-container">
+        <div id="question">Will you be my Valentine?</div>
+        <div id="options">
+            <button id="yes-button" onclick="selectOption('yes')">Yes</button>
+            <button id="no-button" onclick="selectOption('no')">No</button>
+        </div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
